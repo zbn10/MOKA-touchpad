@@ -1,0 +1,10 @@
+{
+    "port": "COM17",
+    "board": "megaTinyCore:megaavr:atxy6",
+    "configuration": "chip=1616",
+    "extra_flags": "-DDEBUG -DROWS=5 -DCOLS=5 -DTPNUM=_target_",
+    "_extra_flags": "-DDEBUG -DROWS=4 -DCOLS=4 -DTPNUM=_target_",
+    "programmer": "serialupdi",
+    "builddir": "",
+    "targets": "0,1"
+}
